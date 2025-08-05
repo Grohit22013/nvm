@@ -1,0 +1,2 @@
+root: C:\Users\HP\AppData\Roaming\nvm
+path: C:\Program Files\nodejs
